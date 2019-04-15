@@ -180,6 +180,13 @@ Once work on a release has been completed:
     Make any last minute changes to the release notes based on changes made
     while testing. Commit any release notes changes to the release branch.
 
+    To see all changes that were committed since the previous release, run
+    the following command, changing the release numbers as appropriate:
+
+    ```bash
+    git log --pretty=oneline --abbrev-commit release_5.3.0 ^release_5.2.5
+    ```
+
 11. **Create the release in Github**
 
     Once a pre-release candidate is declared good to release then apply a
