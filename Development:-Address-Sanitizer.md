@@ -1,5 +1,7 @@
 Address sanitizer is a helpful tool built into gcc that detects memory errors such as buffer overflows and memory leaks.  However, it is somewhat tricky to use with Open GEE due to the scons build system.  Instructions for building Open GEE with address sanitizer are given below.
 
+These instructions have been tested on Ubuntu 16.04, but you may run into issues on other platforms.
+
 1. Edit earth_enterprise/src/SConstruct and find the if statement around line 165 that sets `linkflags` and `optflags` for the different build types.  Find the statements that correspond to your build type and set the flags as follows (you can also specify `-Og` for `optflags` to partially optimize the code):
 
         linkflags = ['-fsanitize=address']
