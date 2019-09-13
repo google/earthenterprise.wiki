@@ -77,6 +77,18 @@ Once work on a release has been completed:
     will be it is a good idea to change these files in master after the release
     branch is created.
 
+5. **Update master**
+    
+    Create Alpha tag for next version on the *master* branch:
+    
+    Example:
+    ```bash
+    $ git checkout master
+    $ git tag -a 5.2.6-1.alpha -m "Open GEE 5.2.6 Alpha release"
+    $
+    ```
+    Then you need to change the same files as the previous step to the next version.
+
 5. **Update documentation**
 
     Make the following documentation updates and then commit them to the release branch.
