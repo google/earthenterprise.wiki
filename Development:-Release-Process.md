@@ -107,22 +107,24 @@ Once work on a release has been completed:
     Make the following documentation updates and then commit them to the release branch.
 
     1. Create release notes for the new release. Pattern it after the
-       [existing release notes](http://www.opengee.org/geedocs/answer/7160000.html).
-    2. Update all the existing release notes pages with a link to the new
-       release notes in the right sidebar.
-    3. Update _earthenterprise/docs/geedocs/&lt;version_number&gt;/index.html_:
-        1. Update the release notes link to point to the new release notes.
-        2. Update the text with the new version number.
-    4. Update earthenterprise/docs/geedocs/index.html to indicate that the
-       new version is now the current version.
-    5. Update all edited or new docs to include the current year in the
-       copyright notice. Example: if the year of the update is 2018 and copyright
-       year notice was '2016-2017' change it to '2016-2018'.
+       existing release notes _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes/relNotesGEE5_3_2.rst_.
+    2. Include the new rst file in _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes.rst_.
+    3. Update the copyright with the current year in _earthenterprise/docs/geedocs/docsrc/conf.py_. 
+       Example: if the year of the update is 2018 and copyright year notice was '2016-2017' 
+       change it to '2016-2018'.
+    4. Generate html for documentation (Whenever there is a change in rst, we need to generate html
+       and commit the changes)
+       ```bash
+       $ cd earthenterprise/docs/geedocs/docsrc
+       $ rm -rf build
+       $ make html
+       $
+       ```
+       you will see that based on the current release number, the folder will be created under 
+       _earthenterprise/docs/geedocs_
     6. Update README.md to update the Travis-CI badge build to the created branch. See 
        (https://travis-ci.org/google/earthenterprise.svg?branch=master). Change "master" to use the new branch 
        name.
-
-
 
 8. **Update Supported Platforms**
 
@@ -203,7 +205,8 @@ Once work on a release has been completed:
 10. **Update release notes**
 
     Make any last minute changes to the release notes based on changes made
-    while testing. Commit any release notes changes to the release branch.
+    while testing. Remember to generate html and Commit any release notes changes
+    to the release branch.
 
     To see all changes that were committed since the previous release, run
     the following command, changing the release numbers as appropriate:
@@ -253,27 +256,19 @@ Once work on a release has been completed:
     concern is to ensure that these changes don't end up in the release.
     On the master branch:
 
-    1. Copy the docs for the prior version to the new version directory,
-       e.g.:
-
+    1. Generate html docs for next release.
        ```bash
-       cd earthenterprise/docs/geedocs
-       cp -rp 5.2.5 5.2.6
+       $ cd earthenterprise/docs/geedocs/docsrc
+       $ rm -rf build
+       $ make html
+       $
        ```
-
+       you will see that based on the  next release number in the master, the folder will be created under 
+       _earthenterprise/docs/geedocs_
     2. Edit earthenterprise/docs/_data/versions.yml to add new entry for the
        new version to the head of the list. Also indicate that this version
-       is under development.
+       is under development. 
     3. Update symlinks to the newest development documents:
-
-        ```bash
-        cd docs/geedocs
-        rm answer art css
-        ln -s 5.2.6/answer answer
-        ln -s 5.2.6/art art
-        ln -s 5.2.6/css css
-        ```
-
         ```bash
         cd earth_enterprise/docs/landing_page
         rm manual
