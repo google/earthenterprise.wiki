@@ -84,6 +84,7 @@ Once work on a release has been completed:
     Example:
     ```bash
     $ git checkout master
+    $ git commit --allow-empty -m "Start of release 5.2.6"
     $ git tag -a 5.2.6-1.alpha -m "Open GEE 5.2.6 Alpha release"
     $
     ```
