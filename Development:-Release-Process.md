@@ -77,7 +77,19 @@ Once work on a release has been completed:
     will be it is a good idea to change these files in master after the release
     branch is created.
 
-5. **Update master**
+5. **Push release branch**
+
+   If changes are made commit them:
+   ```bash
+   $ git commit -a
+   ```
+   Then pushed them:
+   ```bash
+   $ git push --follow-tags -u origin release_5.2.5
+   ```
+
+
+6. **Update master**
     
     Create Alpha tag for next version on the *master* branch:
     
@@ -90,7 +102,7 @@ Once work on a release has been completed:
     ```
     Then you need to change the same files as the previous step to the next version.
 
-5. **Update documentation**
+7. **Update documentation**
 
     Make the following documentation updates and then commit them to the release branch.
 
@@ -112,17 +124,17 @@ Once work on a release has been completed:
 
 
 
-6. **Update Supported Platforms**
+8. **Update Supported Platforms**
 
     If necessary, update the supported platforms and versions in _src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/user_tests/common.py_.
 
-7. **Create the first pre-release in Github**
+9. **Create the first pre-release in Github**
 
     Then follow the instructions, at <https://help.github.com/articles/creating-releases/>. Be
     sure to specify the release candidate tag you just created and indicate
     that it is a pre-release.
 
-8. **Create a source archive artifact for the release**
+10. **Create a source archive artifact for the release**
 
     The default GitHub release process is not really compatible with git-lfs,
     which is used by the earthenterprise repo. It will create source archive
@@ -163,7 +175,7 @@ Once work on a release has been completed:
        example, see [Open GEE 5.2.5 Release]
        (https://github.com/google/earthenterprise/releases/tag/5.2.5-714.9)
 
-9.  **Build and test release**
+11.  **Build and test release**
 
     Testing should be done on all supported operating systems. The test
     systems should be clean VMs or docker images that have not been used to
