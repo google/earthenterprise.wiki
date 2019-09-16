@@ -256,13 +256,21 @@ Once work on a release has been completed:
     concern is to ensure that these changes don't end up in the release.
     On the master branch:
 
-    1. Generate html docs for next release.
+    1. Create release notes for the new release. Pattern it after the
+       existing release notes _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes/relNotesGEE5_3_2.rst_.
+    2. Include the new rst file in _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes.rst_.
+    3. Update the copyright with the current year in _earthenterprise/docs/geedocs/docsrc/conf.py_. 
+       Example: if the year of the update is 2018 and copyright year notice was '2016-2017' 
+       change it to '2016-2018'.
+    4. Generate html for documentation (Whenever there is a change in rst, we need to generate html
+       and commit the changes)
        ```bash
        $ cd earthenterprise/docs/geedocs/docsrc
        $ rm -rf build
        $ make html
        $
        ```
+
        you will see that based on the  next release number in the master, the folder will be created under 
        _earthenterprise/docs/geedocs_
     2. Edit earthenterprise/docs/_data/versions.yml to add new entry for the
