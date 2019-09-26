@@ -1,4 +1,6 @@
-* For documentation on building GEE Fusion and Server see the [build.md](https://github.com/google/earthenterprise/blob/master/earth_enterprise/BUILD.md) file within the repo 
+* For documentation on building GEE Fusion and Server see the [BUILD.md](https://github.com/google/earthenterprise/blob/master/earth_enterprise/BUILD.md) file within the repo 
+
+* For documentation on building GEE Documentation [BUILD_DOCS.md](https://github.com/google/earthenterprise/blob/master/docs/geedocs/docsrc/BUILD_DOCS.md) file within the repo 
 
 * For documentation on how to install Fusion and/or Earth Server, see [Install Fusion or Earth Server](Install-Fusion-or-Earth-Server)
 
