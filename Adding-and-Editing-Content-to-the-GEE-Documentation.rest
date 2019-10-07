@@ -352,4 +352,36 @@ Topics must be manually tagged to appear in the index. Typically, only rubric to
 
 |index|
 
+.. |boldText| image:: images/boldText.png
+.. |bulletedList| image:: bulletedList/index.png
+.. |bulletedSteps| image:: bulletedSteps/index.png
+.. |codeBash| image:: images/codeBash.png
+.. |codeHTML| image:: images/codeHTML.png
+.. |codeNone| image:: images/codeNone.png
+.. |codePerl| image:: images/codePerl.png
+.. |codeXML| image:: images/codeXML.png
+.. |crossReference| image:: images/crossReference.png
+.. |docFolders| image:: images/docFolders.png
+.. |docLinkText| image:: images/docLinkText.png
+.. |docLinkTitle| image:: images/docLinkTitle.png
+.. |externalLink| image:: images/externalLink.png
+.. |google logo| image:: images/googlelogo_color_260x88dp.png
+.. |imageAlias| image:: images/imageAlias.png
+.. |imageDetails| image:: images/imageDetails.png
 .. |index| image:: images/index.png
+.. |inlineCode| image:: images/inlineCode.png
+.. |italicText| image:: images/italicText.png
+.. |label| image:: images/label.png
+.. |letteredSteps| image:: images/letteredSteps.png
+.. |masterIndex| image:: images/masterIndex.png
+.. |multilevelBullets| image:: images/multilevelBullets.png
+.. |note| image:: images/note.png
+.. |numberedSteps| image:: images/numberedSteps.png
+.. |pageTitle| image:: images/pageTitle.png
+.. |rubricMain| image:: images/rubricMain.png
+.. |rubricSub| image:: images/rubricSub.png
+.. |singleLineCode| image:: images/singleLineCode.png
+.. |table| image:: images/table.png
+.. |tip| image:: images/tip.png
+.. |topicIndices| image:: images/topicIndices.png
+.. |warning| image:: images/warning.png
