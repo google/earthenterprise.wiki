@@ -4,7 +4,7 @@ Adding and Editing Content to the GEE Documentation
 
 .. rubric:: How Documentation is Organized
 
-The earthenterprise/docs/geedocs/docsrc/answer folder contains folders for each major topic. These folders contain the individual rst files for that topic. 
+The earthenterprise/docs/geedocs/docsrc/answer folder contains folders for each major topic. These folders contain the individual rst files for that topic.
 
 |docFolders|
 
@@ -38,7 +38,7 @@ Use this option when every step in a list must be completed in order. rst format
    #. Start the GEE Server service.
    #. To test that globe cutting works, load the GEE Globe Cutting
       web page and either create a new portable globe or test with an
-      existing globe. 
+      existing globe.
    #. If you have an existing globe, click List globes and maps directory
       in the GEE Globe Cutting web page and make sure that your globe
       appears there.
@@ -51,8 +51,8 @@ Use this option when every step in a list must be completed in order, but some s
 
    #. Use either of the methods below to set up your custom folder.
 
-      #.  Create a new folder.
-      #.  Move the original folder to a storage volume.
+      a. Create a new folder.
+      b. Move the original folder to a storage volume.
 
    #. Create a symbolic link from the custom folder to the original
       folder location.
@@ -63,11 +63,26 @@ Use this option when every step in a list must be completed in order, but some s
 
 |bulletedSteps|
 
+   #. Use either of the methods below to set up your custom folder.
+
+      -  Create a new folder.
+      -  Move the original folder to a storage volume.
+   
+   #. Create a symbolic link from the custom folder to the original
+      folder location.
+
 .. rubric:: Bulleted List
 
 Use this option when you have an unordered list, such as a list of examples. Please note that if the text of a step continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number.
 
 |bulletedList|
+
+   -  Install and configure GEE Server on the machine that will
+      support users who create portable globes.
+   -  Identify the path to your globes folder. This can be the same
+      mount point for external storage of source data or the GEE
+      Server Publish Root.
+   -  Gain access to an account with root-level privileges.
 
 .. rubric:: Multilevel Bulleted List
 
@@ -75,17 +90,35 @@ Use this option when you have an unordered list, such as a list of examples, and
 
 |multilevelBullets|
 
+   *  Before you begin
+
+      -  Install and configure GEE Server on the machine that will
+         support users who create portable globes.
+      -  Identify the path to your globes folder. This can be the same
+         mount point for external storage of source data or the GEE
+         Server Publish Root.
+
+   * First steps
+
+      -  Gain access to an account with root-level privileges.
+
 .. rubric:: Bold Text
 
 Use **bold text** when you are referring to an action performed by the user. Bold button names, field names, menu commands, and non-code text for users to enter.
 
 |boldText|
 
+   If you have an existing globe, click **List globes and maps directory*
+   in the GEE Globe Cutting web page and make sure that your globe appears there.
+
 .. rubric:: Italic Text
 
 Use *italic text* when you wish to emphasize something. Some users find italics difficult to read, so use italics sparingly.
 
 |italicText|
+
+   If you have an existing globe, click List globes and maps directory.
+   in the *GEE Globe Cutting* web page and make sure that your globe appears there.
 
 .. rubric:: Code-Formatted Text
 
@@ -95,9 +128,23 @@ Use ``code-formatted text`` when you are listing a file path, file name, or comm
 
    |inlineCode|
 
+   By default, GEE Portable stores cut globes in the Apache Document root of
+   the GEE Server at ``/opt/google/gehttpd/htdocs/cutter/globes``. However,
+   you can move the portable globes folder to a custom location.
+
 *  **Single-line code** appears on its own line. You must leave empty lines before and after the code.
 
    |singleLineCode|
+
+   #. Use either of the methods below to set up your custom folder:
+
+      a. Create a new folder:
+
+         ``mkdir /gevol/src/globes``
+
+      b. Move the original folder to a storage volume:
+
+         ``mv /opt/google/gehttpd/htdocs/cutter/globes /gevol/src/globes``
 
 *  **Multi-line code** requires multiple lines. To accomplish this, you must place the text inside a code block. You must 
    leave empty lines before and after the block. To date, Open GEE has used two different types of code blocks:
@@ -106,9 +153,26 @@ Use ``code-formatted text`` when you are listing a file path, file name, or comm
 
       |codeNone|
 
+      .. code-block:: none
+
+         sudo /etc/init.d/geserver stop
+         sudo /etc/init.d/geserver start
+
    -  **HTML code blocks** specify HTML code. Use this when you are entering HTML.
 
       |codeHTML|
+
+      .. code-block:: html
+
+         <html>
+            <head>
+               <meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+               <style type="text/css">
+                  html { height: 100% }
+                  body { height: 100%; margin: 0px; padding: 0px }
+                  #map_canvas { height: 100% }
+               </style>
+               <title>Hello World - GEE 2D Map Example</title>
 
    More information on code blocks can be found `here <https://sublime-and-sphinx- 
    guide.readthedocs.io/en/latest/code_blocks.html>`_
@@ -118,22 +182,35 @@ Use ``code-formatted text`` when you are listing a file path, file name, or comm
 Images are most often screenshots of steps in the instructions. Inserting images is a three-step process.
 
 #. First, add the image to the appropriate folder. Images are kept in the earthenterprise/docs/geedocs/docsrc/art folder, 
-   with subfolders for the topics. 
-#. Next, enter the image details in a directive at the end of the document: an image alias, its path, and dimensions if you wish to 
-   resize the image.
+   with subfolders for the topics.
+#. Next, enter the image details in a directive at the end of the document: an image alias, its path, and dimensions if 
+   you wish to resize the image.
 
    |imageDetails|
 
 #. Last, enter the image alias in the appropriate location in the documentation, remembering to leave empty lines before 
    and after if it is on its own line.
 
-   |image alias|
+   |imageAlias|
+
+   |Google logo|
 
 .. rubric:: Tables
 
 Tables must be formatted carefully, with close attention paid to indents and spacing. Tables should not have a title if they would have the same title as the section they occur in.
 
 |table|
+
+   .. list-table:: Factory
+      
+      :widths: 40 40
+      :header-rows: 1
+
+      * - Factoryclass
+        - Description
+      * - ``geeCreateFusionMap(container, opts?)``
+        - Creates a new Fusion map inside of the given HTML container, which is typically a
+          ``DIV`` element. The options are the same as the options for ``google.maps.Map``.
 
 .. rubric:: External Hyperlinks
 
@@ -151,15 +228,21 @@ You can insert a cross-reference to another page in Open GEE's documentation. Th
 
    |docLinkTitle|
 
+   For more information about GEE commands, see the `Command Reference  
+   <http://www.opengee.org/geedocs/5.3.3/answer/fusionAdministration/commandReference.html>`_.
+
 *  If you wish to use your own text as the link text:
 
    |docLinkText|
+
+   Click `here <http://www.opengee.org/geedocs/5.3.3/answer/fusionAdministration/troubleshootPushPublishIssues.html>`_ for 
+   information about troubleshooting push and publish issues.
 
 .. rubric:: Link to a Specific Location on a Documentation Page
 
 You may also insert a cross-reference to a specific location on another page in Open GEE's documentation. It is a two-step process.
 
-#. First, you must place a label at the destination location. 
+#. First, you must place a label at the destination location.
 
    |label|
 
@@ -167,13 +250,20 @@ You may also insert a cross-reference to a specific location on another page in 
 
    |crossReference|
 
+   -  :ref:`Useful resources <http://www.opengee.org/geedocs/5.3.3/answer/portable/portableDeveloperGuide.html#useful- 
+      resources-portable-developer>`_
+
 .. rubric:: Create a Heading
 
 Headings in the documentation typically take two forms. There are main headings, which are title case, and sub-headings, which are sentence case. Both are tagged the same way.
 
 |rubricMain|
 
+.. rubric:: Custom Globes Folders
+
 |rubricSub|
+
+.. rubric:: To create a custom globes folder
 
 .. rubric:: Add a Note, Tip or Warning
 
@@ -183,13 +273,25 @@ Notes, tips, and warnings are informational messages that appear in a window on 
 
    |note|
 
+   .. note::
+      
+      note text
+
 *  Add a Tip
 
    |tip|
 
+   .. tip::
+      
+      tip text
+
 *  Add a Warning
 
    |warning|
+
+   .. warning::
+   
+      warning text
 
 .. rubric:: Add a Page Title
 
