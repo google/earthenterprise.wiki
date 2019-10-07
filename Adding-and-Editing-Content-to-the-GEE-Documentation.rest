@@ -51,8 +51,8 @@ Use this option when every step in a list must be completed in order, but some s
 
    #. Use either of the methods below to set up your custom folder.
 
-      a.  Create a new folder.
-      b.  Move the original folder to a storage volume.
+      #.  Create a new folder.
+      #.  Move the original folder to a storage volume.
 
    #. Create a symbolic link from the custom folder to the original
       folder location.
