@@ -100,8 +100,6 @@ Use this option when you have an unordered list, such as a list of examples, and
 
    * First steps
 
-      -  Gain access to an account with root-level privileges.
-
 .. rubric:: Bold Text
 
 Use **bold text** when you are referring to an action performed by the user. Bold button names, field names, menu commands, and non-code text for users to enter.
