@@ -106,7 +106,7 @@ Use **bold text** when you are referring to an action performed by the user. Bol
 
 |boldText|
 
-   If you have an existing globe, click **List globes and maps directory*
+   If you have an existing globe, click **List globes and maps directory**.
    in the GEE Globe Cutting web page and make sure that your globe appears there.
 
 .. rubric:: Italic Text
