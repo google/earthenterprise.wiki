@@ -1,0 +1,204 @@
+===================================================
+Adding and Editing Content to the GEE Documentation
+===================================================
+
+.. rubric:: How Documentation is Organized
+
+The earthenterprise/docs/geedocs/docsrc/answer folder contains folders for each major topic. These folders contain the individual rst files for that topic. 
+
+|docFolders|
+
+The earthenterprise/docs/geedocs/docsrc/answer folder has the index files for all the topic folders. These index files contain a list of the rst files for each topic in the order they should be read. These index files create the browse order when users click through a topic using the Previous and Next buttons.
+
+|topicIndices|
+
+The earthenterprise/docs/geedocs/docsrc folder has a index.rst file that lists all the index files for major topics. This master index creates the table of contents users see when they click the Documentation link at the top of the Open GEE website.
+
+|masterIndex|
+
+For example, docsrc/index.rst includes fusionTutorial.rst (the index of the fusionTutorial folder), which includes all of the rst files under the fusionTutorial folder.
+
+.. rubric:: How to Modify or Update Documentation
+
+#. If you are modifying content to an existing file, make the changes in rst syntax.
+
+#. If you are adding a new file under existing topic, create an rst file under the topic folder and add that file in 
+   answer/topicName.rst, then add the content in rst syntax.
+
+.. rubric:: rst Syntax
+
+rst syntax is very particular about indents and spacing, so check the examples below and ensure that your documentation is formatted correctly.
+
+.. rubric:: Numbered List
+
+Use this option when every step in a list must be completed in order. rst format will automatically number steps if they are formatted correctly. Please note that if the text of a steps continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number.
+
+|numberedSteps|
+
+   #. Start the GEE Server service.
+   #. To test that globe cutting works, load the GEE Globe Cutting
+      web page and either create a new portable globe or test with an
+      existing globe. 
+   #. If you have an existing globe, click List globes and maps directory
+      in the GEE Globe Cutting web page and make sure that your globe
+      appears there.
+
+.. rubric:: Multilevel Numbered List
+
+Use this option when every step in a list must be completed in order, but some steps contain multiple smaller steps. rst format will automatically number one level of a list, but the second level must be numbered manually. Please note that if the text of a steps continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number. Also, you must leave a blank line between the different levels of text.
+
+|letteredSteps|
+
+   #. Use either of the methods below to set up your custom folder.
+
+      a.  Create a new folder.
+      b.  Move the original folder to a storage volume.
+
+   #. Create a symbolic link from the custom folder to the original
+      folder location.
+
+.. rubric:: Multilevel Numbered List with Bullets
+
+Use this option when every step in a list must be completed in order, but some steps contain options, not all of which must be used. rst format will automatically number the steps if they are formatted correctly. Please note that if the text of a step continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number. Also, you must leave a blank line between the different levels of text.
+
+|bulletedSteps|
+
+.. rubric:: Bulleted List
+
+Use this option when you have an unordered list, such as a list of examples. Please note that if the text of a step continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number.
+
+|bulletedList|
+
+.. rubric:: Multilevel Bulleted List
+
+Use this option when you have an unordered list, such as a list of examples, and some items have sub-items. Please note that if the text of a step continues onto a second line, it must be indented so that the text aligns with beginning of the text in the first row, not the number. Also, you must leave a blank line between the different levels of text.
+
+|multilevelBullets|
+
+.. rubric:: Bold Text
+
+Use **bold text** when you are referring to an action performed by the user. Bold button names, field names, menu commands, and non-code text for users to enter.
+
+|boldText|
+
+.. rubric:: Italic Text
+
+Use *italic text* when you wish to emphasize something. Some users find italics difficult to read, so use italics sparingly.
+
+|italicText|
+
+.. rubric:: Code-Formatted Text
+
+Use ``code-formatted text`` when you are listing a file path, file name, or command for users to enter. There are several different ways to format code, depending on how it is presented.
+
+*  **Inline code** appears in the middle of a sentence. 
+
+   |inlineCode|
+
+*  **Single-line code** appears on its own line. You must leave empty lines before and after the code.
+
+   |singleLineCode|
+
+*  **Multi-line code** requires multiple lines. To accomplish this, you must place the text inside a code block. You must 
+   leave empty lines before and after the block. To date, Open GEE has used two different types of code blocks:
+
+   -  **Unspecified code blocks** do not specify a code type. Use this when you are entering a ge command.
+
+      |codeNone|
+
+   -  **HTML code blocks** specify HTML code. Use this when you are entering HTML.
+
+      |codeHTML|
+
+   More information on code blocks can be found `here <https://sublime-and-sphinx- 
+   guide.readthedocs.io/en/latest/code_blocks.html>`_
+
+.. rubric:: Add an Image
+
+Images are most often screenshots of steps in the instructions. Inserting images is a three-step process.
+
+#. First, add the image to the appropriate folder. Images are kept in the earthenterprise/docs/geedocs/docsrc/art folder, 
+   with subfolders for the topics. 
+#. Next, enter the image details in a directive at the end of the document: an image alias, its path, and dimensions if you wish to 
+   resize the image.
+
+   |imageDetails|
+
+#. Last, enter the image alias in the appropriate location in the documentation, remembering to leave empty lines before 
+   and after if it is on its own line.
+
+   |image alias|
+
+.. rubric:: Tables
+
+Tables must be formatted carefully, with close attention paid to indents and spacing. Tables should not have a title if they would have the same title as the section they occur in.
+
+|table|
+
+.. rubric:: External Hyperlinks
+
+External hyperlinks follow a standard format, requiring link text and a URL.
+
+|externalLink|
+
+Click `here <https://github.com/google/earthenterprise/wiki>`_ to view the Open GEE wiki.
+
+.. rubric:: Link to a Documentation Page
+
+You can insert a cross-reference to another page in Open GEE's documentation. There are two formats you can use:
+
+*  If you wish to use the page title as the link text:
+
+   |docLinkTitle|
+
+*  If you wish to use your own text as the link text:
+
+   |docLinkText|
+
+.. rubric:: Link to a Specific Location on a Documentation Page
+
+You may also insert a cross-reference to a specific location on another page in Open GEE's documentation. It is a two-step process.
+
+#. First, you must place a label at the destination location. 
+
+   |label|
+
+#. Next, you insert the cross-reference.
+
+   |crossReference|
+
+.. rubric:: Create a Heading
+
+Headings in the documentation typically take two forms. There are main headings, which are title case, and sub-headings, which are sentence case. Both are tagged the same way.
+
+|rubricMain|
+
+|rubricSub|
+
+.. rubric:: Add a Note, Tip or Warning
+
+Notes, tips, and warnings are informational messages that appear in a window on the screen. Use them when you wish to call particular attention to something.
+
+*  Add a Note
+
+   |note|
+
+*  Add a Tip
+
+   |tip|
+
+*  Add a Warning
+
+   |warning|
+
+.. rubric:: Add a Page Title
+
+Page titles are displayed at the top of each page. They should be used as a short summary of the page contents. As well, if you are creating a new page, the file name should be based on the page title. 
+
+|pageTitle|
+
+.. rubric:: Add an Index Entry
+
+Topics must be manually tagged to appear in the index. Typically, only rubric topics appear in the index and entries are limited to nouns.
+
+|index|
