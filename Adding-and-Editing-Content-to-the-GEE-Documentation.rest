@@ -8,8 +8,6 @@ The earthenterprise/docs/geedocs/docsrc/answer folder contains folders for each 
 
 |docFolders|
 
-![docFolders](images/docFolders.png)
-
 The earthenterprise/docs/geedocs/docsrc/answer folder has the index files for all the topic folders. These index files contain a list of the rst files for each topic in the order they should be read. These index files create the browse order when users click through a topic using the Previous and Next buttons.
 
 |topicIndices|
@@ -242,7 +240,7 @@ Images are most often screenshots of steps in the instructions. Inserting images
 
    |imageAlias|
 
-   |Google logo|
+   |googleLogo|
 
 .. rubric:: Tables
 
@@ -367,7 +365,7 @@ Topics must be manually tagged to appear in the index. Typically, only rubric to
 .. |docLinkText| image:: images/docLinkText.png
 .. |docLinkTitle| image:: images/docLinkTitle.png
 .. |externalLink| image:: images/externalLink.png
-.. |google logo| image:: images/googlelogo_color_260x88dp.png
+.. |googleLogo| image:: images/googlelogo_color_260x88dp.png
 .. |imageAlias| image:: images/imageAlias.png
 .. |imageDetails| image:: images/imageDetails.png
 .. |index| image:: images/index.png
