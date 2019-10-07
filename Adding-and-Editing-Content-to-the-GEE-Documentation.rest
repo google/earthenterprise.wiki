@@ -98,7 +98,7 @@ Use this option when you have an unordered list, such as a list of examples, and
       mount point for external storage of source data or the GEE
       Server Publish Root.
 
-   * First steps
+* First steps
 
 .. rubric:: Bold Text
 
