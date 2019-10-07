@@ -145,16 +145,7 @@ you can move the portable globes folder to a custom location.
       ``mv /opt/google/gehttpd/htdocs/cutter/globes /gevol/src/globes``
 
 *  **Multi-line code** requires multiple lines. To accomplish this, you must place the text inside a code block. You must 
-   leave empty lines before and after the block. To date, Open GEE has used two different types of code blocks:
-
-   -  **Unspecified code blocks** do not specify a code type. Use this when you are entering a ge command.
-
-      |codeNone|
-
-   .. code-block:: none
-
-      sudo /etc/init.d/geserver stop
-      sudo /etc/init.d/geserver start
+   leave empty lines before and after the block. To date, Open GEE has used several different types of code blocks:
 
    -  **Bash code blocks** specify BASH commands. Use this when you are entering a Bash command.
 
@@ -172,7 +163,7 @@ you can move the portable globes folder to a custom location.
 
 -  **HTML code blocks** specify HTML code. Use this when you are entering HTML.
 
-      |codeHTML|
+   |codeHTML|
 
    .. code-block:: html
 
@@ -185,6 +176,50 @@ you can move the portable globes folder to a custom location.
                #map_canvas { height: 100% }
                </style>
             <title>Hello World - GEE 2D Map Example</title>
+
+-  **Perl code blocks** specify Perl code. Use this when you are entering Perl commands.
+
+   |codePerl|
+
+   .. code-block:: perl
+
+      #!/usr/bin/perl
+      #
+      # Do you want to back up your vector project or duplicate it as a new project?
+      #
+      use File::Path;
+      use File::Copy;
+
+      # Read in the vector project to be backed up and the directory to
+      # write the scripts and files to.
+      if ($#ARGV != 1){ usage(); exit; }
+      $vector_project = $ARGV[0];
+      $output_dir = $ARGV[1]; chomp( $output_dir );
+
+-  **XML code blocks** specify XML code. Use this when you are entering XML.
+
+   |codeXML|
+
+   .. code-block:: xml
+
+      <TaskRule>
+         <taskname>ImageryPacketLevel</taskname>
+         <inputConstraints/>
+         <outputConstraints/>
+         <cpuConstraint>
+            <minNumCPU>2</minNumCPU>
+            <maxNumCPU>2</maxNumCPU>
+         </cpuConstraint>
+      </TaskRule>
+
+   -  **Unspecified code blocks** do not specify a code type. When in doubt, use an unspecified code block.
+
+      |codeNone|
+
+   .. code-block:: none
+
+      sudo /etc/init.d/geserver stop
+      sudo /etc/init.d/geserver start
 
    More information on code blocks can be found `here <https://sublime-and-sphinx- 
    guide.readthedocs.io/en/latest/code_blocks.html>`_.
