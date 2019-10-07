@@ -361,7 +361,7 @@ Topics must be manually tagged to appear in the index. Typically, only rubric to
 .. |codePerl| image:: images/codePerl.png
 .. |codeXML| image:: images/codeXML.png
 .. |crossReference| image:: images/crossReference.png
-.. |docFolders| image:: images/docFolders.png
+.. |docFolders| image:: ../images/docFolders.png
 .. |docLinkText| image:: images/docLinkText.png
 .. |docLinkTitle| image:: images/docLinkTitle.png
 .. |externalLink| image:: images/externalLink.png
