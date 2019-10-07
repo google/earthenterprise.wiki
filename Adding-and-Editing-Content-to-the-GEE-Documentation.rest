@@ -248,7 +248,7 @@ You may also insert a cross-reference to a specific location on another page in 
 
    |crossReference|
 
-   -  :ref:`Useful resources <http://www.opengee.org/geedocs/5.3.3/answer/portable/portableDeveloperGuide.html#useful- 
+   -  `Useful resources <http://www.opengee.org/geedocs/5.3.3/answer/portable/portableDeveloperGuide.html#useful- 
       resources-portable-developer>`_
 
 .. rubric:: Create a Heading
