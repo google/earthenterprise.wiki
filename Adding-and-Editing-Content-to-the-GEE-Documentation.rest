@@ -156,7 +156,21 @@ you can move the portable globes folder to a custom location.
       sudo /etc/init.d/geserver stop
       sudo /etc/init.d/geserver start
 
-   -  **HTML code blocks** specify HTML code. Use this when you are entering HTML.
+   -  **Bash code blocks** specify BASH commands. Use this when you are entering a Bash command.
+
+      |codeBash|
+
+      .. code-block:: bash
+         cd /gevol/assets
+         for resource in `find . -type d -name "*.kiasset" | sed 's/.kiasset//'`
+         do
+             gequery --infiles $resource > filelist
+             genewimageryresource -o $resource --filelist filelist
+             sleep 1
+             gebuild $resource
+         done
+
+-  **HTML code blocks** specify HTML code. Use this when you are entering HTML.
 
       |codeHTML|
 
