@@ -173,7 +173,7 @@ Use ``code-formatted text`` when you are listing a file path, file name, or comm
                <title>Hello World - GEE 2D Map Example</title>
 
    More information on code blocks can be found `here <https://sublime-and-sphinx- 
-   guide.readthedocs.io/en/latest/code_blocks.html>`_
+   guide.readthedocs.io/en/latest/code_blocks.html>`_.
 
 .. rubric:: Add an Image
 
