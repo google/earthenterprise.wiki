@@ -351,3 +351,5 @@ Page titles are displayed at the top of each page. They should be used as a shor
 Topics must be manually tagged to appear in the index. Typically, only rubric topics appear in the index and entries are limited to nouns.
 
 |index|
+
+.. |index| image:: images/index.png
