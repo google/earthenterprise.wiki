@@ -4,7 +4,7 @@ The earthenterprise/docs/geedocs/docsrc/answer folder contains folders
 for each major topic. These folders contain the individual rst files for
 that topic.
 
-[[blob/master/images/docFolders.png]]
+![image](https://user-images.githubusercontent.com/1726839/66417350-cb4e8900-e9cd-11e9-9d2d-18479630986d.png)
 
 The earthenterprise/docs/geedocs/docsrc/answer folder has the index
 files for all the topic folders. These index files contain a list of the
