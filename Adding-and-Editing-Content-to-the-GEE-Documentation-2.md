@@ -1,4 +1,4 @@
-#How Documentation is Organized
+# How Documentation is Organized
 
 The earthenterprise/docs/geedocs/docsrc/answer folder contains folders
 for each major topic. These folders contain the individual rst files for
@@ -19,7 +19,7 @@ For example, docsrc/index.rst includes fusionTutorial.rst (the index of
 the fusionTutorial folder), which includes all of the rst files under
 the fusionTutorial folder.
 
-#How to Modify or Update Documentation
+# How to Modify or Update Documentation
 
 -   If you are modifying content to an existing file, make the changes
     in rst syntax.
@@ -27,13 +27,13 @@ the fusionTutorial folder.
     file under the topic folder and add that file in
     answer/topicName.rst, then add the content in rst syntax.
 
-**rst Syntax**
+# rst Syntax
 
 rst syntax is very particular about indents and spacing, so check the
 examples below and ensure that your documentation is formatted
 correctly.
 
-**Numbered List**
+# Numbered List
 
 Use this option when every step in a list must be completed in order.
 rst format will automatically number steps if they are formatted
@@ -49,7 +49,7 @@ of the text in the first row, not the number.
     in the GEE Globe Cutting web page and make sure that your globe
     appears there.
 
-**Multilevel Numbered List**
+# Multilevel Numbered List
 
 Use this option when every step in a list must be completed in order,
 but some steps contain multiple smaller steps. rst format will
@@ -65,7 +65,7 @@ leave a blank line between the different levels of text.
 2.  Create a symbolic link from the custom folder to the original folder
     location.
 
-**Multilevel Numbered List with Bullets**
+# Multilevel Numbered List with Bullets
 
 Use this option when every step in a list must be completed in order,
 but some steps contain options, not all of which must be used. rst
@@ -81,7 +81,7 @@ blank line between the different levels of text.
 2.  Create a symbolic link from the custom folder to the original folder
     location.
 
-**Bulleted List**
+# Bulleted List
 
 Use this option when you have an unordered list, such as a list of
 examples. Please note that if the text of a step continues onto a second
@@ -95,7 +95,7 @@ text in the first row, not the number.
     Root.
 -   Gain access to an account with root-level privileges.
 
-**Multilevel Bulleted List**
+# Multilevel Bulleted List
 
 Use this option when you have an unordered list, such as a list of
 examples, and some items have sub-items. Please note that if the text of
@@ -111,7 +111,7 @@ Also, you must leave a blank line between the different levels of text.
         Server Publish Root.
 -   First steps
 
-**Bold Text**
+# Bold Text
 
 Use **bold text** when you are referring to an action performed by the
 user. Bold button names, field names, menu commands, and non-code text
@@ -121,7 +121,7 @@ If you have an existing globe, click **List globes and maps directory**
 in the GEE Globe Cutting web page and make sure that your globe appears
 there.
 
-**Italic Text**
+# Italic Text
 
 Use *italic text* when you wish to emphasize something. Some users find
 italics difficult to read, so use italics sparingly.
@@ -130,7 +130,7 @@ If you have an existing globe, click List globes and maps directory. in
 the *GEE Globe Cutting* web page and make sure that your globe appears
 there.
 
-**Code-Formatted Text**
+# Code-Formatted Text
 
 Use `code-formatted text` when you are listing a file path, file name,
 or command for users to enter. There are several different ways to
@@ -233,7 +233,7 @@ However, you can move the portable globes folder to a custom location.
     \<https://sublime-and-sphinx-
     guide.readthedocs.io/en/latest/code\_blocks.html\>]().
 
-**Add an Image**
+# Add an Image
 
 Images are most often screenshots of steps in the instructions.
 Inserting images is a three-step process.
@@ -250,7 +250,7 @@ Inserting images is a three-step process.
     documentation, remembering to leave empty lines before and after if
     it is on its own line.
 
-**Tables**
+# Tables
 
 Tables must be formatted carefully, with close attention paid to indents
 and spacing. Tables should not have a title if they would have the same
@@ -258,7 +258,7 @@ title as the section they occur in.
 
   : Factory
 
-**External Hyperlinks**
+# External Hyperlinks
 
 External hyperlinks follow a standard format, requiring link text and a
 URL.
@@ -266,7 +266,7 @@ URL.
 Click [here](https://github.com/google/earthenterprise/wiki) to view the
 Open GEE wiki.
 
-**Link to a Documentation Page**
+# Link to a Documentation Page
 
 You can insert a cross-reference to another page in Open GEE\'s
 documentation. There are two formats you can use:
@@ -282,7 +282,7 @@ Click
 [here](http://www.opengee.org/geedocs/5.3.3/answer/fusionAdministration/troubleshootPushPublishIssues.html)
 for information about troubleshooting push and publish issues.
 
-**Link to a Specific Location on a Documentation Page**
+# Link to a Specific Location on a Documentation Page
 
 You may also insert a cross-reference to a specific location on another
 page in Open GEE\'s documentation. It is a two-step process.
@@ -295,7 +295,7 @@ page in Open GEE\'s documentation. It is a two-step process.
     \<http://www.opengee.org/geedocs/5.3.3/answer/portable/portableDeveloperGuide.html\#useful-
     resources-portable-developer\>]()
 
-**Create a Heading**
+# Create a Heading
 
 Headings in the documentation typically take two forms. There are main
 headings, which are title case, and sub-headings, which are sentence
@@ -305,7 +305,7 @@ case. Both are tagged the same way.
 
 **To create a custom globes folder**
 
-**Add a Note, Tip or Warning**
+# Add a Note, Tip or Warning
 
 Notes, tips, and warnings are informational messages that appear in a
 window on the screen. Use them when you wish to call particular
@@ -341,13 +341,13 @@ attention to something.
     warning text
     :::
 
-**Add a Page Title**
+# Add a Page Title
 
 Page titles are displayed at the top of each page. They should be used
 as a short summary of the page contents. As well, if you are creating a
 new page, the file name should be based on the page title.
 
-**Add an Index Entry**
+# Add an Index Entry
 
 Topics must be manually tagged to appear in the index. Typically, only
 rubric topics appear in the index and entries are limited to nouns.
