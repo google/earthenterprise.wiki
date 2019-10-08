@@ -26,8 +26,9 @@ the fusionTutorial folder.
 -   If you are modifying content to an existing file, make the changes
     in rst syntax.
 -   If you are adding a new file under existing topic, create an rst
-    file under the topic folder and add that file in
-    answer/topicName.rst, then add the content in rst syntax.
+    file under the topic folder and add that file where it belongs in
+    the topic list in answer/topicName.rst, then add the content in 
+    rst syntax.
 
 # rst Syntax
 
