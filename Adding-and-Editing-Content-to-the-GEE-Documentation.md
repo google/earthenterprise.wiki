@@ -149,10 +149,10 @@ format code, depending on how it is presented.
     before and after the block. To date, Open GEE has used several
     different types of code blocks:
 
-    -   **Bash code blocks** specify BASH commands. Use this when you
+    -   **Bash code blocks** specify Bash commands. Use this when you
         are entering a Bash command.
 
-        ![image](https://user-images.githubusercontent.com/1726839/66449524-6291fb80-ea23-11e9-8a31-190d29aed436.png)
+        ![image](https://user-images.githubusercontent.com/1726839/66511166-6dd93b80-eaa4-11e9-935f-fa770beca608.png)
 
         ![image](https://user-images.githubusercontent.com/1726839/66442336-59dffc00-ea08-11e9-9929-aefa1c3dc0d7.png)
 
@@ -202,8 +202,9 @@ Inserting images is a three-step process.
     ![image](https://user-images.githubusercontent.com/1726839/66442461-e094d900-ea08-11e9-9c49-7c97b8a9d9a3.png)
 
 3.  Last, enter the image alias in the appropriate location in the
-    documentation, remembering to leave empty lines before and after if
-    it is on its own line.
+    documentation. If the image will be on its own line (rather than
+    in a line with text), remember to leave empty lines before and 
+    after it.
 
     ![image](https://user-images.githubusercontent.com/1726839/66442512-18038580-ea09-11e9-99b8-f8b2158cf5f5.png)
 
@@ -230,7 +231,7 @@ URL.
 
 # Link to a Documentation Page
 
-You can insert a cross-reference to another page in Open GEE\'s
+You can insert a cross-reference to another page in Open GEE's
 documentation. There are two formats you can use:
 
 -   If you wish to use the page title as the link text:
@@ -320,3 +321,7 @@ rubric topics appear in the index and entries are limited to nouns.
 ![image](https://user-images.githubusercontent.com/1726839/66442843-8e54b780-ea0a-11e9-8d1f-7e66880658a3.png)
 
 ![image](https://user-images.githubusercontent.com/1726839/66442861-a62c3b80-ea0a-11e9-89b9-660792338af6.png)
+
+# Build the Finished Documentation
+
+After you have edited rst files, you must generate the html files that are published on opengee.org. For instructions on building the html files, click [here](https://github.com/google/earthenterprise/wiki/Build-Instructions).
