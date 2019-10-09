@@ -226,10 +226,9 @@ title as the section they occur in.
 External hyperlinks follow a standard format, requiring link text and a
 URL.
 
-![image](https://user-images.githubusercontent.com/1726839/66442573-4ed99b80-ea09-11e9-9ffd-61af7a6a13cd.png)
+![image](https://user-images.githubusercontent.com/1726839/66450008-fb754680-ea24-11e9-82e7-2386ab8e9058.png)
 
-Click [here](https://github.com/google/earthenterprise/wiki) to view the
-Open GEE wiki.
+![image](https://user-images.githubusercontent.com/1726839/66442573-4ed99b80-ea09-11e9-9ffd-61af7a6a13cd.png)
 
 # Link to a Documentation Page
 
@@ -238,21 +237,22 @@ documentation. There are two formats you can use:
 
 -   If you wish to use the page title as the link text:
 
-    ![image](https://user-images.githubusercontent.com/1726839/66442598-6a44a680-ea09-11e9-9787-ee73e727402e.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66450032-11830700-ea25-11e9-9d37-b2527e2cd3ab.png)
 
-    For more information about GEE commands, see the [Command Reference](http://www.opengee.org/geedocs/5.3.3/answer/fusionAdministration/commandReference.html).
+    ![image](https://user-images.githubusercontent.com/1726839/66442598-6a44a680-ea09-11e9-9787-ee73e727402e.png)
 
 -   If you wish to use your own text as the link text:
 
-    ![image](https://user-images.githubusercontent.com/1726839/66442628-8a746580-ea09-11e9-9df4-1873f9ac09b2.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66450063-28c1f480-ea25-11e9-8b75-3334a5f41b2c.png)
 
-    Click [here](http://www.opengee.org/geedocs/5.3.3/answer/fusionAdministration/troubleshootPushPublishIssues.html)
-for information about troubleshooting push and publish issues.
+    ![image](https://user-images.githubusercontent.com/1726839/66442628-8a746580-ea09-11e9-9df4-1873f9ac09b2.png)
 
 # Link to a Specific Location on a Documentation Page
 
 You may also insert a cross-reference to a specific location on another
 page in Open GEE's documentation. It is a two-step process.
+
+![image](https://user-images.githubusercontent.com/1726839/66450164-7dfe0600-ea25-11e9-9cfd-f8b476bc930b.png)
 
 1.  First, you must place a label at the destination location.
 
@@ -262,22 +262,21 @@ page in Open GEE's documentation. It is a two-step process.
 
     ![image](https://user-images.githubusercontent.com/1726839/66442687-bee82180-ea09-11e9-97a3-d53f0c95d4dd.png)
 
-    [Useful resources
-    \<http://www.opengee.org/geedocs/5.3.3/answer/portable/portableDeveloperGuide.html\#useful-
-    resources-portable-developer\>]()
-
 # Create a Heading
 
 Headings in the documentation typically take two forms. There are main
 headings, which are title case, and sub-headings, which are sentence
 case. Both are tagged the same way.
 
+Heading
 
-**Custom Globes Folders**
+![image](https://user-images.githubusercontent.com/1726839/66450197-a423a600-ea25-11e9-8875-b8d92dc88415.png)
 
 ![image](https://user-images.githubusercontent.com/1726839/66442718-e8a14880-ea09-11e9-8a04-5c39fd472eb0.png)
 
-**To create a custom globes folder**
+Sub-heading
+
+![image](https://user-images.githubusercontent.com/1726839/66450218-b271c200-ea25-11e9-8265-71b1f6e4171b.png)
 
 ![image](https://user-images.githubusercontent.com/1726839/66442740-fc4caf00-ea09-11e9-8424-98910e7d984c.png)
 
