@@ -268,17 +268,17 @@ Headings in the documentation typically take two forms. There are main
 headings, which are title case, and sub-headings, which are sentence
 case. Both are tagged the same way.
 
-Heading
+-   **Heading**
 
-![image](https://user-images.githubusercontent.com/1726839/66450197-a423a600-ea25-11e9-8875-b8d92dc88415.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66450197-a423a600-ea25-11e9-8875-b8d92dc88415.png)
 
-![image](https://user-images.githubusercontent.com/1726839/66442718-e8a14880-ea09-11e9-8a04-5c39fd472eb0.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66442718-e8a14880-ea09-11e9-8a04-5c39fd472eb0.png)
 
-Sub-heading
+-   **Sub-heading**
 
-![image](https://user-images.githubusercontent.com/1726839/66450218-b271c200-ea25-11e9-8265-71b1f6e4171b.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66450218-b271c200-ea25-11e9-8265-71b1f6e4171b.png)
 
-![image](https://user-images.githubusercontent.com/1726839/66442740-fc4caf00-ea09-11e9-8424-98910e7d984c.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66442740-fc4caf00-ea09-11e9-8424-98910e7d984c.png)
 
 # Add a Note, Tip or Warning
 
