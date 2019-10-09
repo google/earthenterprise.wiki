@@ -221,8 +221,8 @@ you can move the portable globes folder to a custom location.
       sudo /etc/init.d/geserver stop
       sudo /etc/init.d/geserver start
 
-   More information on code blocks can be found `here <https://sublime-and-sphinx- 
-   guide.readthedocs.io/en/latest/code_blocks.html>`_.
+   More information on code blocks can be found [here](https://sublime-and-sphinx- 
+   guide.readthedocs.io/en/latest/code_blocks.html "rst code blocks")
 
 .. rubric:: Add an Image
 
