@@ -40,6 +40,9 @@ rst syntax is very particular about indents and spacing, so check the
 examples below and ensure that your documentation is formatted
 correctly.
 
+In the examples below, the first screenshot shows an example of rendered text
+and the second screenshot shows the rst syntax that created the rendered text.
+
 # Numbered List
 
 Use this option when every step in a list must be completed in order.
@@ -367,30 +370,21 @@ attention to something.
 
 -   Add a Note
 
-    ::: {.note}
-    ::: {.admonition-title}
-    Note
-    :::
+    ![image](https://user-images.githubusercontent.com/1726839/66447920-c7e2ee00-ea1d-11e9-9d93-e6793a70fc38.png)
 
-    note text
-    :::
+    ![image](https://user-images.githubusercontent.com/1726839/66448103-77b85b80-ea1e-11e9-9326-4772050a13f4.png)    
 
--   Add a Tip
+    -   Add a Tip
 
-    ::: {.tip}
-    ::: {.admonition-title}
-    Tip
-    :::
+    ![image](https://user-images.githubusercontent.com/1726839/66448055-4770bd00-ea1e-11e9-81c5-acf7004e269b.png)
 
-    tip text
-    :::
+    ![image](https://user-images.githubusercontent.com/1726839/66448136-99194780-ea1e-11e9-872b-b9e121b06faa.png)
 
 -   Add a Warning
 
-    ::: {.warning}
-    ::: {.admonition-title}
-    Warning
-    :::
+    ![image](https://user-images.githubusercontent.com/1726839/66447992-0bd5f300-ea1e-11e9-8156-877dce6fde66.png)
+
+    ![image](https://user-images.githubusercontent.com/1726839/66448171-b5b57f80-ea1e-11e9-897c-6e703981105c.png)
 
     warning text
     :::
