@@ -51,15 +51,9 @@ correctly. Please note that if the text of a steps continues onto a
 second line, it must be indented so that the text aligns with beginning
 of the text in the first row, not the number.
 
-![image](https://user-images.githubusercontent.com/1726839/66442056-4d0ed880-ea07-11e9-9078-32e0cd731876.png)
+![image](https://user-images.githubusercontent.com/1726839/66449312-a2a4ae80-ea22-11e9-87b8-17f83289d47f.png)
 
-1.  Start the GEE Server service.
-2.  To test that globe cutting works, load the GEE Globe Cutting web
-    page and either create a new portable globe or test with an existing
-    globe.
-3.  If you have an existing globe, click List globes and maps directory
-    in the GEE Globe Cutting web page and make sure that your globe
-    appears there.
+![image](https://user-images.githubusercontent.com/1726839/66442056-4d0ed880-ea07-11e9-9078-32e0cd731876.png)
 
 # Multilevel Numbered List
 
@@ -71,13 +65,9 @@ onto a second line, it must be indented so that the text aligns with
 beginning of the text in the first row, not the number. Also, you must
 leave a blank line between the different levels of text.
 
-![image](https://user-images.githubusercontent.com/1726839/66442104-73347880-ea07-11e9-925c-262007ff1f57.png)
+![image](https://user-images.githubusercontent.com/1726839/66449329-b5b77e80-ea22-11e9-9fda-d12a1e3a477c.png)
 
-1.  Use either of the methods below to set up your custom folder.
-    a.  Create a new folder.
-    b.  Move the original folder to a storage volume.
-2.  Create a symbolic link from the custom folder to the original folder
-    location.
+![image](https://user-images.githubusercontent.com/1726839/66442104-73347880-ea07-11e9-925c-262007ff1f57.png)
 
 # Multilevel Numbered List with Bullets
 
@@ -89,13 +79,9 @@ second line, it must be indented so that the text aligns with beginning
 of the text in the first row, not the number. Also, you must leave a
 blank line between the different levels of text.
 
-![image](https://user-images.githubusercontent.com/1726839/66442158-9ced9f80-ea07-11e9-8e3e-a04c61d39b55.png)
+![image](https://user-images.githubusercontent.com/1726839/66449352-c962e500-ea22-11e9-811c-4d3ba4becbf1.png)
 
-1.  Use either of the methods below to set up your custom folder.
-    -   Create a new folder.
-    -   Move the original folder to a storage volume.
-2.  Create a symbolic link from the custom folder to the original folder
-    location.
+![image](https://user-images.githubusercontent.com/1726839/66442158-9ced9f80-ea07-11e9-8e3e-a04c61d39b55.png)
 
 # Bulleted List
 
@@ -104,14 +90,9 @@ examples. Please note that if the text of a step continues onto a second
 line, it must be indented so that the text aligns with beginning of the
 text in the first row, not the number.
 
-![image](https://user-images.githubusercontent.com/1726839/66442158-9ced9f80-ea07-11e9-8e3e-a04c61d39b55.png)
+![image](https://user-images.githubusercontent.com/1726839/66449375-dda6e200-ea22-11e9-8d2f-80482f7c381e.png)
 
--   Install and configure GEE Server on the machine that will support
-    users who create portable globes.
--   Identify the path to your globes folder. This can be the same mount
-    point for external storage of source data or the GEE Server Publish
-    Root.
--   Gain access to an account with root-level privileges.
+![image](https://user-images.githubusercontent.com/1726839/66442158-9ced9f80-ea07-11e9-8e3e-a04c61d39b55.png)
 
 # Multilevel Bulleted List
 
@@ -121,15 +102,9 @@ a step continues onto a second line, it must be indented so that the
 text aligns with beginning of the text in the first row, not the number.
 Also, you must leave a blank line between the different levels of text.
 
-![image](https://user-images.githubusercontent.com/1726839/66442185-c1e21280-ea07-11e9-84c8-b2cd733342a3.png)
+![image](https://user-images.githubusercontent.com/1726839/66449400-f2837580-ea22-11e9-88a5-04dc11ccb7e3.png)
 
--   Before you begin
-    -   Install and configure GEE Server on the machine that will
-        support users who create portable globes.
-    -   Identify the path to your globes folder. This can be the same
-        mount point for external storage of source data or the GEE
-        Server Publish Root.
--   First steps
+![image](https://user-images.githubusercontent.com/1726839/66442185-c1e21280-ea07-11e9-84c8-b2cd733342a3.png)
 
 # Bold Text
 
@@ -137,22 +112,18 @@ Use **bold text** when you are referring to an action performed by the
 user. Bold button names, field names, menu commands, and non-code text
 for users to enter.
 
-![image](https://user-images.githubusercontent.com/1726839/66442206-da522d00-ea07-11e9-9375-f2d897b99479.png)
+![image](https://user-images.githubusercontent.com/1726839/66449419-07f89f80-ea23-11e9-8265-75d040d15627.png)
 
-If you have an existing globe, click **List globes and maps directory**
-in the GEE Globe Cutting web page and make sure that your globe appears
-there.
+![image](https://user-images.githubusercontent.com/1726839/66442206-da522d00-ea07-11e9-9375-f2d897b99479.png)
 
 # Italic Text
 
 Use *italic text* when you wish to emphasize something. Some users find
 italics difficult to read, so use italics sparingly.
 
-![image](https://user-images.githubusercontent.com/1726839/66442229-f3f37480-ea07-11e9-9359-b6657204dc44.png)
+![image](https://user-images.githubusercontent.com/1726839/66449468-1cd53300-ea23-11e9-9be1-506805e80b82.png)
 
-If you have an existing globe, click List globes and maps directory. in
-the *GEE Globe Cutting* web page and make sure that your globe appears
-there.
+![image](https://user-images.githubusercontent.com/1726839/66442229-f3f37480-ea07-11e9-9359-b6657204dc44.png)
 
 # Code-Formatted Text
 
@@ -162,25 +133,16 @@ format code, depending on how it is presented.
 
 -   **Inline code** appears in the middle of a sentence.
 
-    ![image](https://user-images.githubusercontent.com/1726839/66442281-256c4000-ea08-11e9-8fc6-b2d3f54f5a34.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66449484-2d85a900-ea23-11e9-8a1e-00ff2e263507.png)
 
-By default, GEE Portable stores cut globes in the Apache Document root
-of the GEE Server at `/opt/google/gehttpd/htdocs/cutter/globes`.
-However, you can move the portable globes folder to a custom location.
+    ![image](https://user-images.githubusercontent.com/1726839/66442281-256c4000-ea08-11e9-8fc6-b2d3f54f5a34.png)
 
 -   **Single-line code** appears on its own line. You must leave empty
     lines before and after the code.
 
+    ![image](https://user-images.githubusercontent.com/1726839/66449499-48581d80-ea23-11e9-862d-811caf73617d.png)
+
     ![image](https://user-images.githubusercontent.com/1726839/66442308-3c129700-ea08-11e9-9c3e-c41cc4d94d4f.png)
-
-1.  Use either of the methods below to set up your custom folder:
-    a.  Create a new folder:
-
-        `mkdir /gevol/src/globes`
-
-    b.  Move the original folder to a storage volume:
-
-        `mv /opt/google/gehttpd/htdocs/cutter/globes /gevol/src/globes`
 
 -   **Multi-line code** requires multiple lines. To accomplish this, you
     must place the text inside a code block. You must leave empty lines
@@ -190,82 +152,37 @@ However, you can move the portable globes folder to a custom location.
     -   **Bash code blocks** specify BASH commands. Use this when you
         are entering a Bash command.
 
-        ![image](https://user-images.githubusercontent.com/1726839/66442336-59dffc00-ea08-11e9-9929-aefa1c3dc0d7.png)
+        ![image](https://user-images.githubusercontent.com/1726839/66449524-6291fb80-ea23-11e9-8a31-190d29aed436.png)
 
-        ``` {.bash
-        cd /gevol/assets
-        for resource in `find . -type d -name \"*.kiasset\" | sed 's/.kiasset//'`
-        do
-        gequery --infiles $resource > filelist
-        genewimageryresource -o $resource --filelist filelist
-        sleep 1
-        gebuild $resource
-        done}
-        ```
+        ![image](https://user-images.githubusercontent.com/1726839/66442336-59dffc00-ea08-11e9-9929-aefa1c3dc0d7.png)
 
     -   **HTML code blocks** specify HTML code. Use this when you are
         entering HTML.
 
-        ![image](https://user-images.githubusercontent.com/1726839/66442354-7419da00-ea08-11e9-90a4-313f9d0fb4ff.png)
+        ![image](https://user-images.githubusercontent.com/1726839/66449545-789fbc00-ea23-11e9-9d50-ae6299ee0ca1.png)
 
-    ``` {.html}
-    <html>
-       <head>
-          <meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
-          <style type="text/css">
-             html { height: 100% }
-             body { height: 100%; margin: 0px; padding: 0px }
-             #map_canvas { height: 100% }
-             </style>
-          <title>Hello World - GEE 2D Map Example</title>
-    ```
+        ![image](https://user-images.githubusercontent.com/1726839/66442354-7419da00-ea08-11e9-90a4-313f9d0fb4ff.png)
 
     -   **Perl code blocks** specify Perl code. Use this when you are
         entering Perl commands.
 
+        ![image](https://user-images.githubusercontent.com/1726839/66449581-910fd680-ea23-11e9-89de-a2e7d31913e9.png)
+
         ![image](https://user-images.githubusercontent.com/1726839/66442378-8b58c780-ea08-11e9-8b01-09027b884c16.png)
-
-    ``` {.perl}
-    #!/usr/bin/perl
-    #
-    # Do you want to back up your vector project or duplicate it as a new project?
-    #
-    use File::Path;
-    use File::Copy;
-
-    # Read in the vector project to be backed up and the directory to
-    # write the scripts and files to.
-    if ($#ARGV != 1){ usage(); exit; }
-    $vector_project = $ARGV[0];
-    $output_dir = $ARGV[1]; chomp( $output_dir );
-    ```
 
     -   **XML code blocks** specify XML code. Use this when you are entering
         XML.
 
-        ![image](https://user-images.githubusercontent.com/1726839/66442405-a1ff1e80-ea08-11e9-848c-eb98dc8987e9.png)
+        ![image](https://user-images.githubusercontent.com/1726839/66449597-af75d200-ea23-11e9-8859-5f3ed0f5ca6b.png)
 
-    ``` {.xml}
-    <TaskRule>
-       <taskname>ImageryPacketLevel</taskname>
-       <inputConstraints/>
-       <outputConstraints/>
-       <cpuConstraint>
-          <minNumCPU>2</minNumCPU>
-          <maxNumCPU>2</maxNumCPU>
-       </cpuConstraint>
-    </TaskRule>
-    ```
+        ![image](https://user-images.githubusercontent.com/1726839/66442405-a1ff1e80-ea08-11e9-848c-eb98dc8987e9.png)
 
     -   **Unspecified code blocks** do not specify a code type. When in
         doubt, use an unspecified code block.
 
-        ![image](https://user-images.githubusercontent.com/1726839/66442430-bc38fc80-ea08-11e9-9868-089ad2121733.png)
+        ![image](https://user-images.githubusercontent.com/1726839/66449614-c3213880-ea23-11e9-894e-6bdd23147fa9.png)
 
-    ``` {.none}
-    sudo /etc/init.d/geserver stop
-    sudo /etc/init.d/geserver start
-    ```
+        ![image](https://user-images.githubusercontent.com/1726839/66442430-bc38fc80-ea08-11e9-9868-089ad2121733.png)
 
     More information on code blocks can be found [here
     \<https://sublime-and-sphinx-
@@ -290,15 +207,17 @@ Inserting images is a three-step process.
     documentation, remembering to leave empty lines before and after if
     it is on its own line.
 
-    ![image](https://user-images.githubusercontent.com/1726839/66442480-f6a29980-ea08-11e9-8401-ddceeeaa6a8b.png)
-
     ![image](https://user-images.githubusercontent.com/1726839/66442512-18038580-ea09-11e9-99b8-f8b2158cf5f5.png)
+
+    ![image](https://user-images.githubusercontent.com/1726839/66442480-f6a29980-ea08-11e9-8401-ddceeeaa6a8b.png)
 
 # Tables
 
 Tables must be formatted carefully, with close attention paid to indents
 and spacing. Tables should not have a title if they would have the same
 title as the section they occur in.
+
+![image](https://user-images.githubusercontent.com/1726839/66449805-4fcbf680-ea24-11e9-8c64-a815e548cadf.png)
 
 ![image](https://user-images.githubusercontent.com/1726839/66442538-2fdb0980-ea09-11e9-84d3-ca3b557c188e.png)
 
@@ -374,7 +293,7 @@ attention to something.
 
     ![image](https://user-images.githubusercontent.com/1726839/66448103-77b85b80-ea1e-11e9-9326-4772050a13f4.png)    
 
-    -   Add a Tip
+-   Add a Tip
 
     ![image](https://user-images.githubusercontent.com/1726839/66448055-4770bd00-ea1e-11e9-81c5-acf7004e269b.png)
 
@@ -386,14 +305,13 @@ attention to something.
 
     ![image](https://user-images.githubusercontent.com/1726839/66448171-b5b57f80-ea1e-11e9-897c-6e703981105c.png)
 
-    warning text
-    :::
-
 # Add a Page Title
 
 Page titles are displayed at the top of each page. They should be used
 as a short summary of the page contents. As well, if you are creating a
 new page, the file name should be based on the page title.
+
+![image](https://user-images.githubusercontent.com/1726839/66448327-252b6f00-ea1f-11e9-805b-cea7834462f6.png)
 
 ![image](https://user-images.githubusercontent.com/1726839/66442771-22724f00-ea0a-11e9-9946-53cc55936dad.png)
 
