@@ -184,8 +184,10 @@ format code, depending on how it is presented.
 
         ![image](https://user-images.githubusercontent.com/1726839/66442430-bc38fc80-ea08-11e9-9868-089ad2121733.png)
 
-    More information on code blocks can be found [here](<https://sublime-and-sphinx-
+    More information on code blocks can be found [here](https://sublime-and-sphinx-
     guide.readthedocs.io/en/latest/code\_blocks.html\).
+
+[This link](http://example.net/)
 
 # Add an Image
 
