@@ -92,7 +92,7 @@ text in the first row, not the number.
 
 ![image](https://user-images.githubusercontent.com/1726839/66449375-dda6e200-ea22-11e9-8d2f-80482f7c381e.png)
 
-![image](https://user-images.githubusercontent.com/1726839/66442158-9ced9f80-ea07-11e9-8e3e-a04c61d39b55.png)
+![image](https://user-images.githubusercontent.com/1726839/66450284-ecdb5f00-ea25-11e9-9dbd-fccf849d0a16.png)
 
 # Multilevel Bulleted List
 
@@ -245,7 +245,7 @@ documentation. There are two formats you can use:
 
     ![image](https://user-images.githubusercontent.com/1726839/66450063-28c1f480-ea25-11e9-8b75-3334a5f41b2c.png)
 
-    ![image](https://user-images.githubusercontent.com/1726839/66442628-8a746580-ea09-11e9-9df4-1873f9ac09b2.png)
+    ![image](https://user-images.githubusercontent.com/1726839/66450384-45126100-ea26-11e9-96cd-c6286192efad.png)
 
 # Link to a Specific Location on a Documentation Page
 
