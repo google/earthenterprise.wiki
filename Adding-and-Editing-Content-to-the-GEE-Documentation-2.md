@@ -186,8 +186,6 @@ format code, depending on how it is presented.
 
     More information on code blocks can be found [here](https://sublime-and-sphinx-guide.readthedocs.io/en/latest/code_blocks.html).
 
-[This link](http://example.net/)
-
 # Add an Image
 
 Images are most often screenshots of steps in the instructions.
