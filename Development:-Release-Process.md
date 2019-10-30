@@ -232,7 +232,10 @@ Once work on a release has been completed:
 
     ```bash
     $ git tag -a 5.2.5-714.9 -m "Open GEE 5.2.3 Final"
-    $
+    $ git push origin 5.2.5-714.9
+    Where: Origin is pointing to official OpenGEE repository and '5.2.5-714.9' is an example for the build number.
+    To get build number, run `getversion.py` (https://github.com/google/earthenterprise/blob/master/earth_enterprise/src/scons/getversion.py)
+
     ```
 
     Again follow the instructions at <https://help.github.com/articles/creating-releases/>.
