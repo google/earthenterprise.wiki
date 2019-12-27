@@ -18,14 +18,14 @@
 
 ## Build Prerequisites:
 
-    * Python
+    * Python 2.7
     * Python pexpect installed
     * Swig with support for Python
     * g++ (4.8 or later)
 
 ## Run-time prerequisites:
 
-    * Python
+    * Python 2.7
     * Python tornado installed
     * Python Imaging Library (PIL) installed
 
@@ -42,14 +42,19 @@ Make sure you have Python, the `pexpect` Pip package, as well as `tornado`, g++,
 
     sudo apt-get install g++ python python-pexpect python-tornado libpython-dev swig python-psycopg2
 
-#### On CentOS/RHEL:
+#### On CentOS/RHEL 7:
 
     sudo yum -y install gcc-c++ python python-pip python-tornado swig python-psycopg2
     sudo pip install pexpect
 
+#### On CentOS/RHEL 6:
+
 If you're running an old version of a Red Hat distribution, such as Cent OS or RHEL 6, the packaged `g++` compiler will be too old.  Enable the EPEL package repository, and install `devtoolset2` to get a more recent compiler:
 
     sudo yum install devtoolset-2-toolchain
+    sudo yum -y install ius-release
+    sudo yum -y gcc-c++ swig python27 python27-pip python27-devel
+    sudo pip2.7 install tornado pexpect psycopg2-binary
 
 ### Building
 
