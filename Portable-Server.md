@@ -53,7 +53,7 @@ If you're running an old version of a Red Hat distribution, such as Cent OS or R
 
     sudo yum install devtoolset-2-toolchain
     sudo yum -y install ius-release
-    sudo yum -y gcc-c++ swig python27 python27-pip python27-devel
+    sudo yum -y install gcc-c++ swig python27 python27-pip python27-devel
     sudo pip2.7 install tornado pexpect psycopg2-binary
 
 ### Building
