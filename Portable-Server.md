@@ -29,6 +29,10 @@
     * Python tornado installed
     * Python Imaging Library (PIL) installed
 
+#### On CentOS/RHEL 6:
+
+    sudo yum -y install python27-pip
+    sudo pip2.7 install tornado pillow
 
 # Portable Server on Linux
 
