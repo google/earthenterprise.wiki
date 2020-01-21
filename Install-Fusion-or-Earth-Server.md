@@ -1,9 +1,9 @@
 ## **Supported Operating Systems**
-The installer has been successfully tested on Ubuntu 14.04, Ubuntu 16.04, Red Hat Enterprise Linux 6, Red Hat Enterprise Linux 7, CentOS 6, and CentOS 7.
+The installer has been successfully tested on Ubuntu 16.04, Red Hat Enterprise Linux 6, Red Hat Enterprise Linux 7, CentOS 6, and CentOS 7.
 
 ## Enable Additional Repositories for CentOS & RHEL
 
-For CentOS and RHEL, Specific Yum repositories need to be enabled for different distributions to
+For CentOS and RHEL, specific yum repositories need to be enabled to
 install the required development tools. Note: this section is also contained in the Build instructions.
 
 ### CentOS 7
@@ -50,10 +50,10 @@ To install Fusion or Earth Server, you must prepare the install package from a s
 [Building Earth Enterprise Fusion and Server](Build-Instructions)
 
 ### **Uninstalling Previous Versions**
-If you have a previous version of GEE installed, we recommend that you uninstall the previous version before installing Open GEE.
+If you have version 5.1.2 or earlier of GEE installed, we recommend that you uninstall the previous version before installing Open GEE.
 
 ## **Building the Install Package**
-You will need to build the install package.  The install package is built using scons.  Please note that the default temporary staging area for the install package is /tmp/fusion_os_install.  This can be changed by specifying a different **installdir** parameter. Please note that all steps must use the same directory location.
+You will need to build the install package using scons.  Please note that the default temporary staging area for the install package is /tmp/fusion_os_install.  This can be changed by specifying a different **installdir** parameter. Please note that all steps must use the same directory location.
 
 In the commands below, you may need to change "release=1" to "optimize=1", depending on which type you used when building the source code.  You should use the same flag for both the build and install commands.
 
@@ -73,7 +73,7 @@ In the commands below, you may need to change "release=1" to "optimize=1", depen
 At this point, you have fully built the install package.  The Fusion and Earth Server installers use this package to install their respective components.
 
 ## **Installing Fusion**
-To install fusion run the following command:
+To install Fusion run the following command:
 
     cd earth_enterprise/src/installer
     sudo ./install_fusion.sh
@@ -84,12 +84,14 @@ Run the following to get an explanation of all available customizations:
 
 `sudo ./install_fusion.sh -h`
 
-**Note** The installer adds the `/opt/google/bin` to your path by adding a file to /etc/profile.d. However, these files are only read when you first log in, so you need to log out and back in or reboot before this will occur. Until then, you can temporarily add the bin directory to your path by executing the following command in each bash shell you wish to run Fusion from:
+**Note:** The installer adds `/opt/google/bin` to your path by adding a file to /etc/profile.d. However, these files are only read when you first log in, so you will not be able to run any Open GEE commands until you log out and back in or reboot your machine. If you do not want to log out and back in, you can temporarily add the bin directory to your path by executing the following command in each bash shell you wish to run Fusion from:
 
     export PATH=$PATH:/opt/google/bin
 
+You can also add `/opt/google/bin/` to the front of all Open GEE commands that you run; e.g. `/opt/google/bin/geserveradmin <args>`.
+
 ## **Installing Earth Server**
-To install GEE server run the following command:
+To install GEE Server run the following command:
 
     cd earth_enterprise/src/installer
     sudo ./install_server.sh
@@ -102,7 +104,7 @@ Run the following to get an explanation of all available customizations:
 
 ### Install Run-time Requirements
 
-Install the Python `PIL.Image` module. On Ubuntu you can install the `python-pil` package, on Red Hat platforms—`python-imaging`.
+Install the Python `PIL.Image` module. On Ubuntu you can run `sudo apt-get install python-pil`; on Red Hat platforms, run `sudo yum install python-imaging`.
 
 ## **Installing Tutorial Data**
 To install Tutorial Data after installing Fusion, run the following command:
