@@ -25,6 +25,8 @@ git checkout master
 git fetch upstream
 git pull upstream master
 git push
+git fetch upstream --tags
+git push --tags
 ```
 
 
