@@ -41,7 +41,7 @@ You are now on your shining new feature branch for development.
 
 ## Making Contributions
 
-### Creating a Commits
+### Creating a commit
 When creating a commit message please include the issue number so that git will autolink to that issue. In addition, the commit message should contain a concise description of the change in this branch. 
  
 `Replaced all fizzbars with foobars. Unit test fixed per issue request (#102)`
