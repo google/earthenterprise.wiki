@@ -292,7 +292,7 @@ Once work on a release has been completed:
     latest release and the latest docs.
 
     Update the version status from "unstable" to "latest stable" in 
-    [versions](https://github.com/google/earthenterprise/blob/master/docs/_data/versions.yml)document.
+    [versions](https://github.com/google/earthenterprise/blob/master/docs/_data/versions.yml) document.
 
 15. **Announce the release**
 
