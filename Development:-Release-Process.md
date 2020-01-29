@@ -45,7 +45,6 @@ Once work on a release has been completed:
     ```bash
     $ git checkout master
     $ git tag -a 5.2.5-RC1 -m "Open GEE 5.2.5 Release candidate 1"
-    $
     ```
 
 3. **Create release branch**
@@ -57,7 +56,6 @@ Once work on a release has been completed:
     Example:
     ```bash
     $ git checkout -b release_5.2.5 5.2.5-RC1
-    $
     ```
 
 4. **Update version number**
@@ -97,7 +95,6 @@ Once work on a release has been completed:
     $ git checkout master
     $ git commit --allow-empty -m "Start of release 5.2.6"
     $ git tag -a 5.2.6-1.alpha -m "Open GEE 5.2.6 Alpha release"
-    $
     ```
     Then you need to change the same files as the previous step to the next version.
 
