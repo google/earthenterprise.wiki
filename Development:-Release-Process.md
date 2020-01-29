@@ -286,10 +286,13 @@ Once work on a release has been completed:
         ```
     4. Merge these changes to master.
 
-14. **Update README.md**
+14. **Update README.md and stable version**
 
     Update the main README.md page for the Github repo to include a link to the
     latest release and the latest docs.
+
+    Update the version status from "unstable" to "latest stable" in 
+    [versions](https://github.com/google/earthenterprise/blob/master/docs/_data/versions.yml)document.
 
 15. **Announce the release**
 
