@@ -1,4 +1,4 @@
-## NOTE:
+## Note:
 This documentation is for OpenGEE 5.3.4 and earlier. Up to date documentation for building and installing portable is located [here](https://github.com/google/earthenterprise/blob/master/earth_enterprise/src/portableserver/README.md).
 
 ## Table of Contents
