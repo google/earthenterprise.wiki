@@ -1,4 +1,4 @@
-### This documentation is for OpenGEE 5.3.4 and earlier. Up to date documentation for building and installing portable is located [here](https://github.com/google/earthenterprise/README.md)
+### This documentation is for OpenGEE 5.3.4 and earlier. Up to date documentation for building and installing portable is located [here](https://github.com/google/earthenterprise/tree/master/earth_enterprise/INSTALL.md)
 
 ## Table of Contents
 
