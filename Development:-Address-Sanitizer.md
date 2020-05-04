@@ -6,5 +6,5 @@ These instructions have been tested on Ubuntu 16.04, but you may run into issues
 
         linkflags = ['-fsanitize=address']
         optflags = ['-g', '-fsanitize=address']
-1. The build will fail unless you tell address sanitizer that it should not exit when a leak is found via an environment variable.  Scons does not use the environment variables from the shell it is run in, so this must be done directly in scons.  In the same SConstruct file, add the line `env['ENV']['ASAN_OPTIONS'] = 'halt_on_error=0;detect_leaks=0'` at some point after the `env` variable is created (around line 436).  You can remove `;detect_leaks=0'` to allow scons to detect memory leaks.
+1. The build will fail unless you tell address sanitizer that it should not exit when a leak is found via an environment variable.  Scons does not use the environment variables from the shell it is run in, so this must be done directly in scons.  In the same SConstruct file, add the line `env['ENV']['ASAN_OPTIONS'] = 'halt_on_error=0;detect_leaks=0'` at some point after the `env` variable is created (around line 516).  You can remove `;detect_leaks=0'` to allow scons to detect memory leaks.
 1. Build and run Open GEE.  Address sanitizer will print out information about any memory problems it finds.  This step works best if you run the fusion command line utitilities rather than the fusion UI.
