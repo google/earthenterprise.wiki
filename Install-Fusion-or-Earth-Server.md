@@ -66,7 +66,7 @@ In the commands below, you may need to change "release=1" to "optimize=1", depen
 1. (Mandatory) Create the install package
     ```
     cd earthenterprise/earth_enterprise
-    scons -j8 release=1 stage_install
+    python2.7 /usr/bin/scons -j8 release=1 stage_install
     ```
 
 At this point, you have fully built the install package.  The Fusion and Earth Server installers use this package to install their respective components.
