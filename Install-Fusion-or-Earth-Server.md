@@ -101,6 +101,12 @@ Run the following to get an explanation of all available customizations:
 
 `sudo ./install_server.sh -h`
 
+### Upgrade Asset Root
+
+If you are upgrading or reinstalling from a previous version of OpenGEE, run the following command to upgrade your asset root (note that default asset root location is `/gevol/assets`):
+
+`sudo /opt/google/bin/geupgradeassetroot --assetroot /path/to/asset/root`
+
 ### Install Run-time Requirements
 
 Install the Python `PIL.Image` module. On Ubuntu you can run `sudo apt-get install python-pil`; on Red Hat platforms, run `sudo yum install python-imaging`.
