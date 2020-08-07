@@ -96,7 +96,7 @@ Once work on a release has been completed:
     $ git commit --allow-empty -m "Start of release 5.2.6"
     $ git tag -a 5.2.6-1.alpha -m "Open GEE 5.2.6 Alpha release"
     ```
-    Then you need to change the same files as the **Update version number** step to ensure that master is now the next version.
+    Then you need to change the same files as in the **Update version number** step to ensure that master is now the next version (example 5.2.6).
 
 7. **Update documentation**
 
