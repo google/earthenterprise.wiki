@@ -67,6 +67,8 @@ Once work on a release has been completed:
     - earth_enterprise/src/fusion_version.txt
     - earth_enterprise/src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/common.py
     - earth_enterprise/Upgrade.md (if applicable)
+    - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number in the two
+      links to be the latest version number
   
     Note: many times this is done in the master branch once the next version
     number is known.  If this is the case then you may not have to change these
