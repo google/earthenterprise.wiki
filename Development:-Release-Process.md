@@ -67,8 +67,10 @@ Once work on a release has been completed:
     - earth_enterprise/src/fusion_version.txt
     - earth_enterprise/src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/common.py
     - earth_enterprise/Upgrade.md (if applicable)
-    - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number in the two
-      links to be the latest version number
+    - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number (x.y.z)
+      in the two links, shown below, to be the latest version number
+      https://www.opengee.org/geedocs/x.y.z/answer/geeServerAdmin/createPortableGlobesMaps.html
+      https://www.opengee.org/geedocs/x.y.z/answer/portable/portableDeveloperGuide.html
   
     Note: many times this is done in the master branch once the next version
     number is known.  If this is the case then you may not have to change these
