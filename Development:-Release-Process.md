@@ -44,7 +44,7 @@ Once work on a release has been completed:
     Example:
     ```bash
     $ git checkout master
-    $ git tag -a 5.2.5-RC1 -m "Open GEE 5.2.5 Release candidate 1"
+    $ git tag -a 5.2.5-RC1 -m "Release Candidate 1 for Open GEE 5.2.5"
     ```
 
 3. **Create release branch**
