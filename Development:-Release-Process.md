@@ -89,7 +89,6 @@ Once work on a release has been completed:
    $ git push --follow-tags -u origin release_5.2.5
    ```
 
-
 6. **Update master**
     
     Create Alpha tag for next version on the *master* branch:
@@ -160,30 +159,22 @@ Once work on a release has been completed:
     **Note**: This process needs to be done for all pre releases as well as
     the final release.
 
-    1. Make a temporary directory to contain the repo files. e.g.
-       `mkdir earthenterprise_5.2.5; cd earthenterprise_5.2.5`
+    1. Cd into the `scripts` directory under `earthenterprise`.
 
-    2. Make sure you have a copy of the `build_release_archive.sh` script in
-       the temporary directory. It is in the earthenterprise repo or can
-       be downloaded [here](https://github.com/google/earthenterprise/raw/master/scripts/build_release_archive.sh).
-
-    3. Set execute permissions on the script if necessary
-       `chmod a+x build_release_archive.sh`
-
-    4. Run the script, specifying the release branch from the repo to
+    2. Run the `build_release_archive.sh` script, specifying the release branch from the repo to
        package. e.g. `./build_release_archive.sh release_5.2.5`
 
-    5. After the script has run and created the archives
+    3. After the script has run and created the archives
        `earthenterprise.tar.gz` and `earthenterprise.zip`, rename them to
        include the version string (see above for the command to retrieve
        the version string), so that it's clear what the archive contains.
        e.g `mv earthenterprise.tar.gz earthenterprise-5.2.5-714.9.tar.gz`
 
-    6. Edit the release page to upload these 2 additional files. For an
+    4. Edit the release page to upload these 2 additional files. For an
        example, see [Open GEE 5.2.5 Release]
        (https://github.com/google/earthenterprise/releases/tag/5.2.5-714.9)
 
-11.  **Build and test release**
+11. **Build and test release**
 
     Testing should be done on all supported operating systems. The test
     systems should be clean VMs or docker images that have not been used to
