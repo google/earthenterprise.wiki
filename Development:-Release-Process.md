@@ -31,6 +31,51 @@ Once work on a release has been completed:
     Use the principles of [semantic versioning](http://semver.org/) to select
     the new release number.
 
+7. **Update documentation**
+
+    Make the following documentation updates and then commit them to the master branch.
+    It is important to make these changes on the master branch before creating the release
+    branch to make it easier to merge the release branch into the master branch.
+
+    1. Create release notes for the new release. Pattern it after the
+       existing release notes _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes/relNotesGEE5_3_2.rst_.
+    2. Include the new rst file in _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes.rst_.
+    3. Update the copyright with the current year in _earthenterprise/docs/geedocs/docsrc/conf.py_. 
+    4. Generate html for documentation (Whenever there is a change in rst, we need to generate html
+       and commit the changes)
+       ```bash
+       $ cd earthenterprise/docs/geedocs/docsrc
+       $ rm -rf build
+       $ make html
+       ```
+       you will see that based on the current release number, the folder will be created under 
+       _earthenterprise/docs/geedocs_
+
+    Commit these changes to the master branch.
+
+4. **Update version number**
+
+    The following files need to be updated with the latest version number.
+
+    - earth_enterprise/src/support/geecheck/geecheck.pl (2 places)
+    - earth_enterprise/src/fusion_version.txt
+    - earth_enterprise/src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/common.py
+    - earth_enterprise/Upgrade.md (several places)
+    - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number (x.y.z)
+      in the two links, shown below, to be the latest version number
+      https://www.opengee.org/geedocs/x.y.z/answer/geeServerAdmin/createPortableGlobesMaps.html
+      https://www.opengee.org/geedocs/x.y.z/answer/portable/portableDeveloperGuide.html
+  
+    Commit these changes to the master branch
+
+    Note: many times this is done early in the release, so these changes may have been made already.
+
+
+8. **Update Supported Platforms**
+
+    If necessary, update the supported platforms and versions in _src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/user_tests/common.py_.
+    Commit these changes to the master branch.
+
 2. **Create the first release candidate tag**
 
     Create the first release candidate tag from latest commit on master.
@@ -44,54 +89,25 @@ Once work on a release has been completed:
     Example:
     ```bash
     $ git checkout master
-    $ git tag -a 5.2.5-RC1 -m "Release Candidate 1 for Open GEE 5.2.5"
+    $ git tag -a 5.2.5-RC1 -m "Open GEE 5.2.5 Release Candidate 1"
     ```
 
 3. **Create release branch**
 
     Create a release branch named `release_X.Y.Z` where `X.Y.Z` is the
     release number. This branch should be based on the RC1 tag you just
-    created in the previous step.
+    created in the previous step. Then push the release branch to
+    GitHub.
 
     Example:
     ```bash
     $ git checkout -b release_5.2.5 5.2.5-RC1
-    ```
-
-4. **Update version number**
-
-    The following files need to be updated with the latest version number.
-    Commit these updates to the release branch.
-
-    - earth_enterprise/src/support/geecheck/geecheck.pl (2 places)
-    - earth_enterprise/src/fusion_version.txt
-    - earth_enterprise/src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/common.py
-    - earth_enterprise/Upgrade.md (several places)
-    - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number (x.y.z)
-      in the two links, shown below, to be the latest version number
-      https://www.opengee.org/geedocs/x.y.z/answer/geeServerAdmin/createPortableGlobesMaps.html
-      https://www.opengee.org/geedocs/x.y.z/answer/portable/portableDeveloperGuide.html
-  
-    Note: many times this is done in the master branch once the next version
-    number is known.  If this is the case then you may not have to change these
-    files on the release branch.  Also, if you know what the next version number
-    will be it is a good idea to change these files in master after the release
-    branch is created.
-
-5. **Push release branch**
-
-   If changes are made commit them:
-   ```bash
-   $ git commit -a
-   ```
-   Then push them:
-   ```bash
    $ git push --follow-tags -u origin release_5.2.5
-   ```
+    ```
 
 6. **Update master**
     
-    Create Alpha tag for next version on the *master* branch:
+    Create an alpha tag for next version on the *master* branch:
     
     Example:
     ```bash
@@ -107,40 +123,13 @@ Once work on a release has been completed:
    $ git push --follow-tags -u origin master
    ```
 
-7. **Update documentation**
-
-    Make the following documentation updates and then commit them to the release branch.
-
-    1. Create release notes for the new release. Pattern it after the
-       existing release notes _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes/relNotesGEE5_3_2.rst_.
-    2. Include the new rst file in _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes.rst_.
-    3. Update the copyright with the current year in _earthenterprise/docs/geedocs/docsrc/conf.py_. 
-       Example: if the year of the update is 2018 and copyright year notice was '2016-2017' 
-       change it to '2016-2018'.
-    4. Generate html for documentation (Whenever there is a change in rst, we need to generate html
-       and commit the changes)
-       ```bash
-       $ cd earthenterprise/docs/geedocs/docsrc
-       $ rm -rf build
-       $ make html
-       $
-       ```
-       you will see that based on the current release number, the folder will be created under 
-       _earthenterprise/docs/geedocs_
-    6. Update README.md to update the Travis-CI badge build to the created branch. See 
-       (https://travis-ci.org/google/earthenterprise.svg?branch=master). Change "master" to use the new branch 
-       name.
-
-8. **Update Supported Platforms**
-
-    If necessary, update the supported platforms and versions in _src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/user_tests/common.py_.
-
 9. **Create the first pre-release in Github**
 
     If you have committed any changes to the release branch after creating the RC1 tag,
-    create a new RC by repeating step 2 (but with a tag that ends in RC2).
+    create a new RC by repeating the step "Create the first release candidate tag"
+    (but with a tag that ends in RC2).
 
-    Then follow the instructions, at <https://help.github.com/articles/creating-releases/>. Be
+    Then follow the instructions at <https://help.github.com/articles/creating-releases/>. Be
     sure to specify the release candidate tag you just created and indicate
     that it is a pre-release.
 
@@ -182,8 +171,7 @@ Once work on a release has been completed:
     Testing should be done on all supported operating systems. The test
     systems should be clean VMs or docker images that have not been used to
     build or run Open GEE previously. Testers should test the latest
-    pre-release release candidate. More information about the testing
-    process will be released soon.
+    release candidate.
 
     If testing reveals any bugs that need to be fixed, those fixes should be
     applied to the release branch. The release branch can be merged into
@@ -191,8 +179,8 @@ Once work on a release has been completed:
     the changes will be merged into master when the release is complete.
 
     Each time a new set of fixes is applied to the release branch, a new
-    pre-release candidate should be generated and regression testing should
-    be performed on the pre-release. The tag for the new pre-release candidate
+    release candidate should be generated and regression testing should
+    be performed. The tag for the new release candidate
     should be `X.Y.Z-RCN` where `X.Y.Z` is the version number and `N` is
     one more than the previous release candidate number (initially as stated
     above RC1).
@@ -204,8 +192,9 @@ Once work on a release has been completed:
 
 10. **Update release notes**
 
-    Make any last minute changes to the release notes based on changes made
-    while testing. Remember to generate html and Commit any release notes changes
+    Update the release notes to cover the significant changes made during
+    the release as well as any bugs fixed while testing.
+    Remember to generate html and commit any release notes changes
     to the release branch.
 
     To see all changes that were committed since the previous release, run
@@ -223,7 +212,7 @@ Once work on a release has been completed:
     run to get this string).
 
     **NOTE:** the head of the release branch should be pointing to the
-    latest pre-release candidate at this point. For example, if the 3rd
+    latest release candidate at this point. For example, if the 3rd
     release candidate was declared to be the one that will be shipped then
     the head of the release branch in the above example should be pointing
     to the tag `5.2.5-RC3`.
@@ -233,14 +222,14 @@ Once work on a release has been completed:
     ```bash
     $ git tag -a 5.2.5-714.9 -m "Open GEE 5.2.3 Final"
     $ git push origin 5.2.5-714.9
-    Where: Origin is pointing to official OpenGEE repository and '5.2.5-714.9' is an example for the build number.
+    Where: origin is pointing to official Open GEE repository and '5.2.5-714.9' is an example for the build number.
     To get build number, run `getversion.py` (https://github.com/google/earthenterprise/blob/master/earth_enterprise/src/scons/getversion.py)
 
     ```
 
     Again follow the instructions at <https://help.github.com/articles/creating-releases/>.
     But this time specify the final release tag you just created and
-    do not select 'this release as a pre-release'.
+    do not select 'this release is a pre-release'.
 
 12. **Merge changes back into master**
 
@@ -248,30 +237,23 @@ Once work on a release has been completed:
     the release are included in master.  This may involve resolving some
     merge conflicts if other work has already been merged into master.
 
-    If the next step (Copy docs for next release) has already been done,
-    also merge any documentation changes made during the release to the
-    documentation for the next version.
-
 13. **Copy docs for next release**
 
-    This step can be done on master at any point after the release notes and
-    version number changes have been merged back into master. The main
-    concern is to ensure that these changes don't end up in the release.
+    This step can be done on master at any point after the release branch
+    is created. The main concern is to ensure that changes for the following
+    release don't end up in this release.
     On the master branch:
 
     1. Create release notes for the new release. Pattern it after the
        existing release notes _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes/relNotesGEE5_3_2.rst_.
     2. Include the new rst file in _earthenterprise/docs/geedocs/docsrc/answer/releaseNotes.rst_.
     3. Update the copyright with the current year in _earthenterprise/docs/geedocs/docsrc/conf.py_. 
-       Example: if the year of the update is 2018 and copyright year notice was '2016-2017' 
-       change it to '2016-2018'.
     4. Generate html for documentation (Whenever there is a change in rst, we need to generate html
        and commit the changes)
        ```bash
        $ cd earthenterprise/docs/geedocs/docsrc
        $ rm -rf build
        $ make html
-       $
        ```
 
        you will see that based on the  next release number in the master, the folder will be created under 
@@ -285,7 +267,7 @@ Once work on a release has been completed:
         rm manual
         ln -s ../../../docs/geedocs/5.2.6 manual
         ```
-    4. Merge these changes to master.
+    4. Commit these changes to the master branch.
 
 14. **Update README.md and stable version**
 
@@ -306,16 +288,6 @@ Once work on a release has been completed:
     This is an optional step but if done it must be done **after** creating
     the final and permanent release tag for the release.  Also, clean up the
     corresponding releases on the release page.
-
-17. **Set alpha tag for next release**
-
-    Once the next version is known then an alpha tag should be set on the master
-    branch so builds from master can start using that version
-
-    Example:
-    ```bash
-    git tag -a 5.2.6-0.alpha -m "Setting next version release version tag to 5.2.6"
-    ```
 
 ### Merging the release branch into master
 
