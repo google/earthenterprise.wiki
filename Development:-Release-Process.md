@@ -66,7 +66,7 @@ Once work on a release has been completed:
     - earth_enterprise/src/support/geecheck/geecheck.pl (2 places)
     - earth_enterprise/src/fusion_version.txt
     - earth_enterprise/src/fusion/portableglobe/cutter/cgi-bin/geecheck_tests/common.py
-    - earth_enterprise/Upgrade.md (if applicable)
+    - earth_enterprise/Upgrade.md (several places)
     - earth_enterprise/src/fusion/portableglobe/servers/local/preview/help.html: update the version number (x.y.z)
       in the two links, shown below, to be the latest version number
       https://www.opengee.org/geedocs/x.y.z/answer/geeServerAdmin/createPortableGlobesMaps.html
@@ -84,7 +84,7 @@ Once work on a release has been completed:
    ```bash
    $ git commit -a
    ```
-   Then pushed them:
+   Then push them:
    ```bash
    $ git push --follow-tags -u origin release_5.2.5
    ```
@@ -101,6 +101,12 @@ Once work on a release has been completed:
     $ git tag -a 5.2.6-1.alpha -m "Open GEE 5.2.6 Alpha release"
     ```
     Then you need to change the same files as in the **Update version number** step to ensure that master is now the next version (example 5.2.6).
+
+   Then commit and push the changes:
+   ```bash
+   $ git commit -a
+   $ git push --follow-tags -u origin master
+   ```
 
 7. **Update documentation**
 
