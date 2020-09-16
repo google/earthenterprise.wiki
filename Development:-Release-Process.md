@@ -137,6 +137,9 @@ Once work on a release has been completed:
 
 9. **Create the first pre-release in Github**
 
+    If you have committed any changes to the release branch after creating the RC1 tag,
+    create a new RC by repeating step 2 (but with a tag that ends in RC2).
+
     Then follow the instructions, at <https://help.github.com/articles/creating-releases/>. Be
     sure to specify the release candidate tag you just created and indicate
     that it is a pre-release.
