@@ -277,13 +277,7 @@ Once work on a release has been completed:
     Update the version status from "unstable" to "latest stable" in 
     [versions](https://github.com/google/earthenterprise/blob/master/docs/_data/versions.yml) document.
 
-15. **Announce the release**
-
-    Write and publish a blog post announcing the new release and highlighting
-    some of the major changes. Also announce the release on the Google Earth
-    Enterprise Google Group and the Slack channel with a link to the blog post.
-
-16. **Delete pre-release RC tags**
+15. **Delete pre-release RC tags**
 
     This is an optional step but if done it must be done **after** creating
     the final and permanent release tag for the release.  Also, clean up the
