@@ -1,8 +1,12 @@
+# Important!
+
+Please read the [Open GEE Archive Announcement](https://github.com/google/earthenterprise/wiki/Open-GEE-Archive-Announcement).
+
 ## Welcome to the Earth Enterprise Wiki!
 
-This wiki is  guide to building and contributing to Earth Enterprise.  For help with Earth Enterprise, please refer to the links in [Other Resources](#other-resource) below.
+This wiki is a guide to building and contributing to Earth Enterprise.  For help with Earth Enterprise, please refer to the links in [Other Resources](#other-resource) below.
 
-# Earth Enterprise
+## Earth Enterprise
 
 Earth Enterprise is the open source release of Google Earth Enterprise, a geospatial application which provides the ability to build and host custom 3D globes and 2D maps. Earth Enterprise does not provide a private version of Google imagery that’s currently available in Google Maps or Earth.
 
