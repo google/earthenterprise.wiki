@@ -22,7 +22,7 @@ th, 2023.
 ### What Now?
 
 Moving forward, we’re offering to any customer who wants to move to a supported version of GEE a
-glide path to GEEP (https://hexagonusfederal.com/what-we-do/products/geospatial-solutions-andcontent/geep). We are making strides in providing support for RHEL 8, Python 3, containerization, and
+glide path to GEEP (https://hexagonusfederal.com/what-we-do/products/geospatial-solutions-and-content/geep). We are making strides in providing support for RHEL 8, Python 3, containerization, and
 exciting new use-cases.
 
 _The Google Earth Enterprise Client (EC) desktop application will continue to be supported by Google with_
