@@ -1,6 +1,6 @@
 # Important!
 
-Please read the [Open GEE Archive Announcement](https://github.com/google/earthenterprise/wiki/Open-GEE-Archive-Announcement).
+The `google/earthenterprise` repository is being archived. Please read the [Open GEE Archive Announcement](https://github.com/google/earthenterprise/wiki/Open-GEE-Archive-Announcement).
 
 ## Welcome to the Earth Enterprise Wiki!
 
